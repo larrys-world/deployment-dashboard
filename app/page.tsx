@@ -10,6 +10,9 @@ interface Tool {
   lastDeploy?: string;
   health?: 'up' | 'down' | 'unknown';
   notes?: string;
+  revenueMin?: number;
+  revenueMax?: number;
+  searchVolume?: string;
 }
 
 const tools: Tool[] = [
@@ -20,7 +23,11 @@ const tools: Tool[] = [
     status: 'deployed',
     lastDeploy: '2026-02-25',
     health: 'unknown'
-  },
+ ,
+    revenueMin: 50,
+    revenueMax: 100,
+    searchVolume: '100K+'
+  }},
   {
     name: 'BMI Calculator',
     repo: 'bmi-calculator',
@@ -28,7 +35,11 @@ const tools: Tool[] = [
     status: 'deployed',
     lastDeploy: '2026-02-25',
     health: 'unknown'
-  },
+ ,
+    revenueMin: 100,
+    revenueMax: 200,
+    searchVolume: '300K+'
+  }},
   {
     name: 'Business Loan Calculator',
     repo: 'business-loan-calculator',
@@ -36,7 +47,11 @@ const tools: Tool[] = [
     status: 'deployed',
     lastDeploy: '2026-02-25',
     health: 'unknown'
-  },
+ ,
+    revenueMin: 50,
+    revenueMax: 100,
+    searchVolume: '20K+'
+  }},
   {
     name: 'Deployment Dashboard',
     repo: 'deployment-dashboard',
@@ -45,7 +60,11 @@ const tools: Tool[] = [
     lastDeploy: '2026-02-25',
     health: 'unknown',
     notes: 'This dashboard'
-  },
+ ,
+    revenueMin: 0,
+    revenueMax: 0,
+    searchVolume: 'Internal'
+  }},
   {
     name: 'Freelance Rate Calculator',
     repo: 'freelance-rate-calculator',
@@ -53,7 +72,11 @@ const tools: Tool[] = [
     status: 'deployed',
     lastDeploy: '2026-02-21',
     health: 'unknown'
-  },
+ ,
+    revenueMin: 25,
+    revenueMax: 50,
+    searchVolume: '10K+'
+  }},
   {
     name: 'Investment Calculator',
     repo: 'investment-calculator',
@@ -62,7 +85,11 @@ const tools: Tool[] = [
     lastDeploy: '2026-02-25',
     health: 'unknown',
     notes: 'High-value finance tool'
-  },
+ ,
+    revenueMin: 75,
+    revenueMax: 150,
+    searchVolume: '50K+'
+  }},
   {
     name: 'Lorem Ipsum Generator',
     repo: 'lorem-ipsum-generator',
@@ -70,7 +97,11 @@ const tools: Tool[] = [
     status: 'deployed',
     lastDeploy: '2026-02-25',
     health: 'unknown'
-  },
+ ,
+    revenueMin: 50,
+    revenueMax: 100,
+    searchVolume: '100K+'
+  }},
   {
     name: 'Mortgage Calculator',
     repo: 'mortgage-calculator',
@@ -79,7 +110,11 @@ const tools: Tool[] = [
     lastDeploy: '2026-02-25',
     health: 'unknown',
     notes: 'High-value finance tool'
-  },
+ ,
+    revenueMin: 150,
+    revenueMax: 300,
+    searchVolume: '200K+'
+  }},
   {
     name: 'Password Generator',
     repo: 'password-generator',
@@ -88,7 +123,11 @@ const tools: Tool[] = [
     lastDeploy: '2026-02-25',
     health: 'unknown',
     notes: '1M+ searches/month'
-  },
+ ,
+    revenueMin: 100,
+    revenueMax: 200,
+    searchVolume: '300K+'
+  }},
   {
     name: 'Percentage Calculator',
     repo: 'percentage-calculator',
@@ -96,7 +135,11 @@ const tools: Tool[] = [
     status: 'deployed',
     lastDeploy: '2026-02-21',
     health: 'unknown'
-  },
+ ,
+    revenueMin: 100,
+    revenueMax: 200,
+    searchVolume: '200K+'
+  }},
   {
     name: 'QR Code Generator',
     repo: 'qr-code-generator',
@@ -105,7 +148,11 @@ const tools: Tool[] = [
     lastDeploy: '2026-02-25',
     health: 'unknown',
     notes: '500K+ searches/month - HIGH PRIORITY'
-  },
+ ,
+    revenueMin: 200,
+    revenueMax: 500,
+    searchVolume: '500K+'
+  }},
   {
     name: 'Tax Calculator',
     repo: 'tax-calculator',
@@ -114,7 +161,11 @@ const tools: Tool[] = [
     lastDeploy: '2026-02-25',
     health: 'unknown',
     notes: 'High-value finance tool'
-  },
+ ,
+    revenueMin: 100,
+    revenueMax: 200,
+    searchVolume: '100K+'
+  }},
   {
     name: 'Tip Calculator',
     repo: 'tip-calculator',
@@ -122,7 +173,11 @@ const tools: Tool[] = [
     status: 'deployed',
     lastDeploy: '2026-02-21',
     health: 'unknown'
-  },
+ ,
+    revenueMin: 75,
+    revenueMax: 150,
+    searchVolume: '150K+'
+  }},
   {
     name: 'Tool Hub',
     repo: 'tool-hub',
@@ -131,7 +186,11 @@ const tools: Tool[] = [
     lastDeploy: '2026-02-25',
     health: 'unknown',
     notes: 'Central directory for all tools'
-  },
+ ,
+    revenueMin: 0,
+    revenueMax: 0,
+    searchVolume: 'Directory'
+  }},
   {
     name: 'Tools Directory',
     repo: 'tools-directory',
@@ -140,7 +199,11 @@ const tools: Tool[] = [
     lastDeploy: '2026-02-25',
     health: 'unknown',
     notes: 'Alternative directory layout'
-  },
+ ,
+    revenueMin: 0,
+    revenueMax: 0,
+    searchVolume: 'Directory'
+  }},
   {
     name: 'Unit Converter',
     repo: 'unit-converter',
@@ -148,7 +211,11 @@ const tools: Tool[] = [
     status: 'deployed',
     lastDeploy: '2026-02-25',
     health: 'unknown'
-  },
+ ,
+    revenueMin: 75,
+    revenueMax: 150,
+    searchVolume: '150K+'
+  }},
   {
     name: 'Word Counter',
     repo: 'word-counter',
@@ -156,7 +223,11 @@ const tools: Tool[] = [
     status: 'deployed',
     lastDeploy: '2026-02-25',
     health: 'unknown'
-  }
+ ,
+    revenueMin: 100,
+    revenueMax: 200,
+    searchVolume: '200K+'
+  }}
 ];
 
 export default function DeploymentDashboard() {
@@ -203,6 +274,9 @@ export default function DeploymentDashboard() {
     blocked: tools.filter(t => t.status === 'blocked').length,
     inProgress: tools.filter(t => t.status === 'in-progress').length,
     total: tools.length
+  ,
+    totalRevenueMin: tools.filter(t => t.status === 'deployed').reduce((sum, t) => sum + (t.revenueMin || 0), 0),
+    totalRevenueMax: tools.filter(t => t.status === 'deployed').reduce((sum, t) => sum + (t.revenueMax || 0), 0)
   };
 
   return (
@@ -257,6 +331,9 @@ export default function DeploymentDashboard() {
                   Last Deploy
                 </th>
                 <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">
+                  Revenue Potential
+                </th>
+                <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">
                   Notes
                 </th>
               </tr>
@@ -304,10 +381,10 @@ export default function DeploymentDashboard() {
             Goal: Deploy all built tools to generate $200+/month revenue
           </p>
           <p className="mt-1">
-            Current: {stats.deployed} tools deployed, $0 revenue (need monetization implementation)
+            Current: {stats.deployed} tools deployed, ${stats.totalRevenueMin}-${stats.totalRevenueMax}/mo potential, $0 actual (need monetization)
           </p>
           <p className="mt-1 text-xs">
-            Dashboard auto-updates on page load
+            Last updated: 2026-02-25 13:25 PST | Auto-updates on page load
           </p>
         </div>
       </div>
