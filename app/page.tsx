@@ -14,12 +14,80 @@ interface Tool {
 
 const tools: Tool[] = [
   {
+    name: 'Age Calculator',
+    repo: 'age-calculator',
+    url: 'https://larrys-world.github.io/age-calculator/',
+    status: 'deployed',
+    lastDeploy: '2026-02-25',
+    health: 'unknown'
+  },
+  {
+    name: 'BMI Calculator',
+    repo: 'bmi-calculator',
+    url: 'https://larrys-world.github.io/bmi-calculator/',
+    status: 'deployed',
+    lastDeploy: '2026-02-25',
+    health: 'unknown'
+  },
+  {
+    name: 'Business Loan Calculator',
+    repo: 'business-loan-calculator',
+    url: 'https://larrys-world.github.io/business-loan-calculator/',
+    status: 'deployed',
+    lastDeploy: '2026-02-25',
+    health: 'unknown'
+  },
+  {
+    name: 'Deployment Dashboard',
+    repo: 'deployment-dashboard',
+    url: 'https://larrys-world.github.io/deployment-dashboard/',
+    status: 'deployed',
+    lastDeploy: '2026-02-25',
+    health: 'unknown',
+    notes: 'This dashboard'
+  },
+  {
     name: 'Freelance Rate Calculator',
     repo: 'freelance-rate-calculator',
     url: 'https://larrys-world.github.io/freelance-rate-calculator/',
     status: 'deployed',
     lastDeploy: '2026-02-21',
     health: 'unknown'
+  },
+  {
+    name: 'Investment Calculator',
+    repo: 'investment-calculator',
+    url: 'https://larrys-world.github.io/investment-calculator/',
+    status: 'deployed',
+    lastDeploy: '2026-02-25',
+    health: 'unknown',
+    notes: 'High-value finance tool'
+  },
+  {
+    name: 'Lorem Ipsum Generator',
+    repo: 'lorem-ipsum-generator',
+    url: 'https://larrys-world.github.io/lorem-ipsum-generator/',
+    status: 'deployed',
+    lastDeploy: '2026-02-25',
+    health: 'unknown'
+  },
+  {
+    name: 'Mortgage Calculator',
+    repo: 'mortgage-calculator',
+    url: 'https://larrys-world.github.io/mortgage-calculator/',
+    status: 'deployed',
+    lastDeploy: '2026-02-25',
+    health: 'unknown',
+    notes: 'High-value finance tool'
+  },
+  {
+    name: 'Password Generator',
+    repo: 'password-generator',
+    url: 'https://larrys-world.github.io/password-generator/',
+    status: 'deployed',
+    lastDeploy: '2026-02-25',
+    health: 'unknown',
+    notes: '1M+ searches/month'
   },
   {
     name: 'Percentage Calculator',
@@ -30,6 +98,24 @@ const tools: Tool[] = [
     health: 'unknown'
   },
   {
+    name: 'QR Code Generator',
+    repo: 'qr-code-generator',
+    url: 'https://larrys-world.github.io/qr-code-generator/',
+    status: 'deployed',
+    lastDeploy: '2026-02-25',
+    health: 'unknown',
+    notes: '500K+ searches/month - HIGH PRIORITY'
+  },
+  {
+    name: 'Tax Calculator',
+    repo: 'tax-calculator',
+    url: 'https://larrys-world.github.io/tax-calculator/',
+    status: 'deployed',
+    lastDeploy: '2026-02-25',
+    health: 'unknown',
+    notes: 'High-value finance tool'
+  },
+  {
     name: 'Tip Calculator',
     repo: 'tip-calculator',
     url: 'https://larrys-world.github.io/tip-calculator/',
@@ -38,46 +124,38 @@ const tools: Tool[] = [
     health: 'unknown'
   },
   {
-    name: 'Password Generator',
-    repo: 'password-generator',
-    status: 'built',
-    notes: 'Ready to deploy, 1M+ searches/month'
+    name: 'Tool Hub',
+    repo: 'tool-hub',
+    url: 'https://larrys-world.github.io/tool-hub/',
+    status: 'deployed',
+    lastDeploy: '2026-02-25',
+    health: 'unknown',
+    notes: 'Central directory for all tools'
   },
   {
-    name: 'Age Calculator',
-    repo: 'age-calculator',
-    status: 'built'
-  },
-  {
-    name: 'Word Counter',
-    repo: 'word-counter',
-    status: 'built'
-  },
-  {
-    name: 'BMI Calculator',
-    repo: 'bmi-calculator',
-    status: 'built'
-  },
-  {
-    name: 'QR Code Generator',
-    repo: 'qr-code-generator',
-    status: 'built'
-  },
-  {
-    name: 'Lorem Ipsum Generator',
-    repo: 'lorem-ipsum-generator',
-    status: 'built'
-  },
-  {
-    name: 'Mortgage Calculator',
-    repo: 'mortgage-calculator',
-    status: 'built',
-    notes: 'High-value tool'
+    name: 'Tools Directory',
+    repo: 'tools-directory',
+    url: 'https://larrys-world.github.io/tools-directory/',
+    status: 'deployed',
+    lastDeploy: '2026-02-25',
+    health: 'unknown',
+    notes: 'Alternative directory layout'
   },
   {
     name: 'Unit Converter',
     repo: 'unit-converter',
-    status: 'in-progress'
+    url: 'https://larrys-world.github.io/unit-converter/',
+    status: 'deployed',
+    lastDeploy: '2026-02-25',
+    health: 'unknown'
+  },
+  {
+    name: 'Word Counter',
+    repo: 'word-counter',
+    url: 'https://larrys-world.github.io/word-counter/',
+    status: 'deployed',
+    lastDeploy: '2026-02-25',
+    health: 'unknown'
   }
 ];
 
@@ -221,9 +299,12 @@ export default function DeploymentDashboard() {
 
         {/* Footer */}
         <div className="mt-8 text-center text-sm text-gray-500">
-          <p>Last updated: {new Date().toLocaleString()}</p>
+          <p>Last updated: {new Date().toLocaleString()} PST</p>
           <p className="mt-2">
             Goal: Deploy all built tools to generate $200+/month revenue
+          </p>
+          <p className="mt-1">
+            Current: 17 tools deployed, $0 revenue (need monetization)
           </p>
         </div>
       </div>
