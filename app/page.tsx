@@ -304,7 +304,10 @@ export default function DeploymentDashboard() {
             Goal: Deploy all built tools to generate $200+/month revenue
           </p>
           <p className="mt-1">
-            Current: 17 tools deployed, $0 revenue (need monetization)
+            Current: {stats.deployed} tools deployed, $0 revenue (need monetization implementation)
+          </p>
+          <p className="mt-1 text-xs">
+            Dashboard auto-updates on page load
           </p>
         </div>
       </div>
