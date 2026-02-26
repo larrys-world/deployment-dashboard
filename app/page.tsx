@@ -27,7 +27,7 @@ const tools: Tool[] = [
     revenueMin: 50,
     revenueMax: 100,
     searchVolume: '100K+'
-  }},
+  },
   {
     name: 'BMI Calculator',
     repo: 'bmi-calculator',
@@ -39,7 +39,7 @@ const tools: Tool[] = [
     revenueMin: 100,
     revenueMax: 200,
     searchVolume: '300K+'
-  }},
+  },
   {
     name: 'Business Loan Calculator',
     repo: 'business-loan-calculator',
@@ -51,7 +51,7 @@ const tools: Tool[] = [
     revenueMin: 50,
     revenueMax: 100,
     searchVolume: '20K+'
-  }},
+  },
   {
     name: 'Deployment Dashboard',
     repo: 'deployment-dashboard',
@@ -64,7 +64,7 @@ const tools: Tool[] = [
     revenueMin: 0,
     revenueMax: 0,
     searchVolume: 'Internal'
-  }},
+  },
   {
     name: 'Freelance Rate Calculator',
     repo: 'freelance-rate-calculator',
@@ -76,7 +76,7 @@ const tools: Tool[] = [
     revenueMin: 25,
     revenueMax: 50,
     searchVolume: '10K+'
-  }},
+  },
   {
     name: 'Investment Calculator',
     repo: 'investment-calculator',
@@ -89,7 +89,7 @@ const tools: Tool[] = [
     revenueMin: 75,
     revenueMax: 150,
     searchVolume: '50K+'
-  }},
+  },
   {
     name: 'Lorem Ipsum Generator',
     repo: 'lorem-ipsum-generator',
@@ -101,7 +101,7 @@ const tools: Tool[] = [
     revenueMin: 50,
     revenueMax: 100,
     searchVolume: '100K+'
-  }},
+  },
   {
     name: 'Mortgage Calculator',
     repo: 'mortgage-calculator',
@@ -114,7 +114,7 @@ const tools: Tool[] = [
     revenueMin: 150,
     revenueMax: 300,
     searchVolume: '200K+'
-  }},
+  },
   {
     name: 'Password Generator',
     repo: 'password-generator',
@@ -127,7 +127,7 @@ const tools: Tool[] = [
     revenueMin: 100,
     revenueMax: 200,
     searchVolume: '300K+'
-  }},
+  },
   {
     name: 'Percentage Calculator',
     repo: 'percentage-calculator',
@@ -139,7 +139,7 @@ const tools: Tool[] = [
     revenueMin: 100,
     revenueMax: 200,
     searchVolume: '200K+'
-  }},
+  },
   {
     name: 'QR Code Generator',
     repo: 'qr-code-generator',
@@ -152,7 +152,7 @@ const tools: Tool[] = [
     revenueMin: 200,
     revenueMax: 500,
     searchVolume: '500K+'
-  }},
+  },
   {
     name: 'Tax Calculator',
     repo: 'tax-calculator',
@@ -165,7 +165,7 @@ const tools: Tool[] = [
     revenueMin: 100,
     revenueMax: 200,
     searchVolume: '100K+'
-  }},
+  },
   {
     name: 'Tip Calculator',
     repo: 'tip-calculator',
@@ -177,7 +177,7 @@ const tools: Tool[] = [
     revenueMin: 75,
     revenueMax: 150,
     searchVolume: '150K+'
-  }},
+  },
   {
     name: 'Tool Hub',
     repo: 'tool-hub',
@@ -190,7 +190,7 @@ const tools: Tool[] = [
     revenueMin: 0,
     revenueMax: 0,
     searchVolume: 'Directory'
-  }},
+  },
   {
     name: 'Tools Directory',
     repo: 'tools-directory',
@@ -203,7 +203,7 @@ const tools: Tool[] = [
     revenueMin: 0,
     revenueMax: 0,
     searchVolume: 'Directory'
-  }},
+  },
   {
     name: 'Unit Converter',
     repo: 'unit-converter',
@@ -215,7 +215,7 @@ const tools: Tool[] = [
     revenueMin: 75,
     revenueMax: 150,
     searchVolume: '150K+'
-  }},
+  },
   {
     name: 'Word Counter',
     repo: 'word-counter',
@@ -227,7 +227,7 @@ const tools: Tool[] = [
     revenueMin: 100,
     revenueMax: 200,
     searchVolume: '200K+'
-  }}
+  }
 ];
 
 export default function DeploymentDashboard() {
